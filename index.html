@@ -257,6 +257,71 @@
     }
     .status-panel hr { display: none; }
 
+
+    /* ---------- Figures & tables ---------- */
+    figure.figure {
+      margin: 32px 0;
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    figure.figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    figcaption, .table-caption {
+      font-family: var(--sans);
+      font-size: .88rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    figcaption { margin-top: 14px; padding: 0 4px; }
+    figcaption strong, .table-caption strong { color: var(--green-dark); font-weight: 600; }
+
+    .table-block {
+      margin: 32px 0;
+      padding: 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .table-caption { margin: 0 0 14px; padding: 0 4px; }
+    .table-scroll { overflow-x: auto; }
+    table.data-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-family: var(--sans);
+      font-size: .92rem;
+      line-height: 1.4;
+      overflow: hidden;
+      border: 1px solid var(--green);
+      border-radius: 10px;
+    }
+    .data-table th, .data-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    .data-table thead th {
+      background: var(--green);
+      color: #fff;
+      font-weight: 600;
+      border-bottom: 0;
+      white-space: nowrap;
+    }
+    .data-table thead th small { display: block; font-weight: 400; opacity: .85; }
+    .data-table tbody th { font-weight: 500; color: var(--ink); }
+    .data-table td { font-variant-numeric: tabular-nums; }
+    .data-table th:not(:first-child), .data-table td { text-align: right; }
+    .data-table tbody tr:nth-child(even) { background: var(--green-soft); }
+    .data-table tbody tr:last-child th, .data-table tbody tr:last-child td { border-bottom: 0; }
+
     /* ---------- Responsive ---------- */
     @media (max-width: 860px) {
       .layout { grid-template-columns: 1fr; gap: 24px; }
@@ -327,6 +392,12 @@ Coastal flooding threatens communities, infrastructure and natural environments.
 <p>Mangrove roots, trunks and branches obstruct moving water. As waves pass through the vegetation, this resistance creates hydrodynamic drag, which is the force that slows water when it meets an obstacle. The movement also creates turbulence, or irregular motion within the water. As a result, waves can become smaller as they travel through the forest.</p>
 <p>The amount of wave reduction partly depends on vegetation density. Field research by Horstman et al. (2014) found that wave attenuation increased with the volume of vegetation in the forest. This suggests that areas with more vegetation can provide greater resistance to passing waves. However, vegetation density is not the only factor. Forest width, water depth and wave conditions also influence performance [Gijsman et al., 2021; van Hespen et al., 2023].</p>
         </div>
+
+        <figure class="figure" id="Figure1">
+          <img src="Figure_1.png" alt="Conceptual diagram of a mangrove forest in cross-section. Hydrodynamic, morphological, ecological and external processes act on water level, wave attenuation, surface elevation and forest structure, which determine wave attenuation capacity (functionality) and future wave attenuation capacity (persistence).">
+          <figcaption><strong>Figure 1:</strong> Processes that influence the wave attenuation capacity of a mangrove forest (functionality) and its future wave attenuation capacity (persistence). Source: van Hespen et al. (2023).</figcaption>
+        </figure>
+
       </section>
 
       <section>
@@ -340,21 +411,57 @@ Coastal flooding threatens communities, infrastructure and natural environments.
       </section>
 
       <section>
+        <div class="table-block" id="Table1">
+          <p class="table-caption"><strong>Table 1:</strong> Structural characteristics of mangrove forest at three study sites. Source: Novitzky (2010).</p>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Structural characteristic</th>
+                  <th scope="col">Crystal Bay<small>(Site 1)</small></th>
+                  <th scope="col">Cockroach Bay<small>(Site 2)</small></th>
+                  <th scope="col">Rookery Bay<small>(Site 3)</small></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Average tree height (cm)</th><td>132.44</td><td>492.3</td><td>603.91</td></tr>
+                <tr><th scope="row">Average trunk diameter (cm)</th><td>3.18</td><td>8.65</td><td>12.74</td></tr>
+                <tr><th scope="row">Mangrove density (trees/m)</th><td>0.86</td><td>2.02</td><td>1.42</td></tr>
+                <tr><th scope="row">Basal area (m²/ha)</th><td>7.94</td><td>58.74</td><td>127.48</td></tr>
+                <tr><th scope="row">Above-ground biomass (kg/m²)</th><td>5.66</td><td>32.36</td><td>63.1</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </section>
+
+      <section>
         <h3 id="Effectiveness & Limitations">Effectiveness & Limitations</h3>
         <div class="prose" id="EffectText">
 <p>Mangroves provide benefits beyond reducing wave energy. Their roots help hold sediment in place, which can limit erosion and support coastal habitats. They also store carbon in their vegetation and surrounding soils. This is known as blue carbon and is an important environmental benefit of mangrove forests [Choudhary et al., 2024].</p>
 <p>However, mangroves cannot prevent every type of coastal flooding. Their effectiveness depends on the condition and development of the forest as well as the surrounding environment. Newly established seedlings, for example, do not provide the same level of protection as a mature forest. If trees die or vegetation becomes less dense, the forest's ability to reduce wave energy may also decrease [van Hespen et al., 2023]. It is also important to distinguish wave attenuation from storm surge. A storm surge is a rise in sea level caused by a storm, [Met Office, n.d.] whereas wave attenuation is the reduction of waves as they pass through vegetation. Mangroves may contribute to wider coastal protection, but engineers must consider other sources of flood risk when planning a defence system [Gijsman et al., 2021].</p>
 <p>Mangroves and conventional structures do not have to be competing solutions. Engineers can consider using them together in a hybrid coastal defence. For example, mangroves could reduce incoming wave energy before it reaches an engineered structure, while the structure provides additional protection where needed. Whether this approach is suitable depends on the coastline, available space and level of protection required (van Hespen et al., 2023).
 </p>
+
+        <figure class="figure" id="Figure2">
+          <img src="Figure.png" alt="Four-panel framework for mangrove coastal protection. A: resilience engineering options such as additional wave attenuation, ecological restoration, additional flood protection and adaptation. B: monitoring the present situation. C: modelling present and future flood risk exposure for 1 in 1 year and 1 in 100 year storms. D: adaptive management from a long-term perspective.">
+          <figcaption><strong>Figure 2:</strong> Framework combining resilience engineering, monitoring, modelling and adaptive management for mangrove coastal protection. Source: van Hespen et al. (2023).</figcaption>
+        </figure>
+        
         </div>
+
+
+
       </section>
-      
-<section>
+
+	<section>
         <h3 id="Conclusion">Conclusion</h3>
         <div class="prose" id="ConcText">
 <p>Overall, mangroves reduce wave energy through resistance created by their roots, trunks and branches. Research shows that vegetation density, forest width and local water conditions affect their performance. They also provide environmental benefits, including sediment stabilisation and carbon storage. However, they cannot prevent every form of coastal flooding, and their effectiveness depends on the condition of the forest. For civil engineers, mangroves are best considered as one part of a wider coastal defence system, potentially working alongside conventional structures.</p>
         </div>
       </section>
+
 
       <!--Table of figure-->
 
