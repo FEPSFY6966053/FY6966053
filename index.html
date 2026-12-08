@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+-<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -299,7 +299,7 @@
         <li><a href="#How Mangroves Reduce Wave Energy">How Mangroves Reduce Wave Energy</a></li>
         <li><a href="#Differences in Mangrove Structure">Differences in Mangrove Structure</a></li>
         <li><a href="#Effectiveness & Limitations">Effectiveness & Limitations</a></li>
-        <li><a href="#Hybrid Solution">Hybrid Solutions</a></li>
+        <li><a href="#Conclusion">Conclusion</a></li>
         <li><a href="#References">References</a></li>
       </ul>
     </nav>
@@ -344,6 +344,15 @@ Coastal flooding threatens communities, infrastructure and natural environments.
         <div class="prose" id="EffectText">
 <p>Mangroves provide benefits beyond reducing wave energy. Their roots help hold sediment in place, which can limit erosion and support coastal habitats. They also store carbon in their vegetation and surrounding soils. This is known as blue carbon and is an important environmental benefit of mangrove forests [Choudhary et al., 2024].</p>
 <p>However, mangroves cannot prevent every type of coastal flooding. Their effectiveness depends on the condition and development of the forest as well as the surrounding environment. Newly established seedlings, for example, do not provide the same level of protection as a mature forest. If trees die or vegetation becomes less dense, the forest's ability to reduce wave energy may also decrease [van Hespen et al., 2023]. It is also important to distinguish wave attenuation from storm surge. A storm surge is a rise in sea level caused by a storm, [Met Office, n.d.] whereas wave attenuation is the reduction of waves as they pass through vegetation. Mangroves may contribute to wider coastal protection, but engineers must consider other sources of flood risk when planning a defence system [Gijsman et al., 2021].</p>
+<p>Mangroves and conventional structures do not have to be competing solutions. Engineers can consider using them together in a hybrid coastal defence. For example, mangroves could reduce incoming wave energy before it reaches an engineered structure, while the structure provides additional protection where needed. Whether this approach is suitable depends on the coastline, available space and level of protection required (van Hespen et al., 2023).
+</p>
+        </div>
+      </section>
+      
+<section>
+        <h3 id="Conclusion">Conclusion</h3>
+        <div class="prose" id="ConcText">
+<p>Overall, mangroves reduce wave energy through resistance created by their roots, trunks and branches. Research shows that vegetation density, forest width and local water conditions affect their performance. They also provide environmental benefits, including sediment stabilisation and carbon storage. However, they cannot prevent every form of coastal flooding, and their effectiveness depends on the condition of the forest. For civil engineers, mangroves are best considered as one part of a wider coastal defence system, potentially working alongside conventional structures.</p>
         </div>
       </section>
 
@@ -449,8 +458,9 @@ van Hespen, R., Hu, Z., Borsje, B., De Dominicis, M., Friess, D.A., Jevrejeva, S
     const EnergyCount = displayWordCount("EnergyText");
     const StructCount = displayWordCount("StructText");
     const EffectCount = displayWordCount("EffectText");
+    const ConcCount = displayWordCount("ConcText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + EnergyCount + StructCount + EffectCount;
+    const totalWordCount = IntroductionCount + EnergyCount + StructCount + EffectCount + ConcCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
@@ -461,9 +471,6 @@ van Hespen, R., Hu, Z., Borsje, B., De Dominicis, M., Friess, D.A., Jevrejeva, S
       </div>
     </article>
   </div>
-
-</body>
-</html>
 
 </body>
 </html>
